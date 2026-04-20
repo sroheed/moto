@@ -167,7 +167,11 @@ footer small{
 }
 
 @media screen and (min-width: 960px) {
-    
+   
+    body{
+    background: linear-gradient(135deg, #fff 0%,#fff 17%,#E9290F 5%,#E9290F 40%,#535353 20%,#535353) 
+
+    }
     header {
         width: 90%;
         padding-left: 5%;
@@ -211,7 +215,11 @@ footer small{
     justify-content: center;
     gap: 15px;
     width: 100%;
-}
+    }
+   .icons  {
+    display: flex;
+    justify-content: center;
+    }
 
     .media {
         display: grid;
